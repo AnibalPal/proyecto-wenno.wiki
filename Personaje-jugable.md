@@ -1,6 +1,6 @@
-Estructura de nodos:
+### Estructura de nodos
 
-Máquina de estados:
+### Máquina de estados
 Para el comportamiento del jugador utilizamos el patrón de [[máquina de estados finita|https://www.gdquest.com/tutorial/godot/design-patterns/finite-state-machine/]]. Específicamente el patrón de máquina de estados finita que utiliza nodos para representar los estados posibles del jugador. 
 
 Dado que el jugador pasará por constantes cambios a lo largo de su aventura, esta máquina de estados también tiene la funcionalidad de deshabilitar nodos, así podemos debugear con mayor facilidad y además facilitar el agregar / quitar habilidades sin tener que modificar tanto el código. 
