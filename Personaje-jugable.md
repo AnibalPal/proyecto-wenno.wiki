@@ -49,3 +49,14 @@ classDiagram
     PlayerStateData <.. PlayerState : uses
     PlayerStateData <.. PlayerStateMachine : uses
 ```
+
+Diagrama de estados del jugador:
+```mermaid
+stateDiagram-v2
+    [*] --> Idle
+    Idle --> Running : start
+    Running --> Idle : stop
+    Running --> Dead : die
+    Dead --> [*]
+```
+
