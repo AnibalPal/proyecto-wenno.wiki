@@ -16,7 +16,15 @@ Acá se muestra un diagrama de las interacciones entre estas clases:
 
 ```mermaid
 classDiagram
-    direction BT
+    namespace Base {
+        class State
+        class StateMachine
+    }
+    namespace Player {
+        class PlayerState
+        class PlayerStateMachine
+        class PlayerStateData
+    }
     class State {
         <>
     }
