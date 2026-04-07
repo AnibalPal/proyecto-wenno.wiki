@@ -53,10 +53,14 @@ classDiagram
 Diagrama de estados del jugador:
 ```mermaid
 stateDiagram-v2
-    [*] --> Idle
-    Idle --> Running : start
-    Running --> Idle : stop
-    Running --> Dead : die
-    Dead --> [*]
+    Idle --> Run
+    Idle --> Jump
+    Idle --> Fall
+    Run --> Idle
+    Run --> Jump
+    Run --> Fall
+    Jump --> Fall
+    Fall --> Idle
+    Fall --> Run
 ```
 
