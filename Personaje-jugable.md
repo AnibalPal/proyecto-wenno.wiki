@@ -64,3 +64,7 @@ stateDiagram-v2
     Fall --> Run
 ```
 
+### Como agregar un estado
+Veamos esto con un ejemplo, asumiendo que agregamos el nuevo estado: "Attack". Primero debemos agregar un nodo tipo Node como hijo del nodo StateMachine:
+<img width="252" height="206" alt="imagen" src="https://github.com/user-attachments/assets/4f4ececa-aed6-46a5-bfb6-67a8531fdf18" />
+
