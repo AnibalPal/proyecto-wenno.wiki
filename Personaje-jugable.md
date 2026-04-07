@@ -32,8 +32,10 @@ classDiagram
         <>
     }
     class PlayerStateData {
-        +virtualVar
-        +CONSTANT
+        +virtual transitions
+        +const state_name1
+        +const state_name2
+        +const state_name3+
     }
     class PlayerState {
         +PlayerStateData data
