@@ -1,1 +1,3 @@
-Explicar toda la mamada que hice
+Estructura de nodos:
+
+
