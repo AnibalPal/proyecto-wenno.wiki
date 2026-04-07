@@ -16,6 +16,7 @@ Acá se muestra un diagrama de las interacciones entre estas clases:
 
 ```mermaid
 classDiagram
+    direction TB
     class State {
         <>
     }
