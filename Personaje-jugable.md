@@ -38,10 +38,8 @@ classDiagram
         +const state_name3+
     }
     class PlayerState {
-        +PlayerStateData data
     }
     class PlayerStateMachine {
-        +PlayerStateData data
     }
 
     State <|-- PlayerState
