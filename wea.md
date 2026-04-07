@@ -1,1 +1,0 @@
-Projecto wenno es un videojuego inspirado en megamanX(todos menos el X7), Megaman Zero y Megaman ZX.
