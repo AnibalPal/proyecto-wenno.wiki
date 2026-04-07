@@ -3,7 +3,7 @@ Esta wiki describe los sistemas principales y como trabajar sobre estos. Tambié
 Sistemas actuales:
 
 - Personajes:
-    - [Personaje jugable](Personaje jugable)
+    - [[Personaje jugable|Personaje jugable]]
     - Enemigos
     - Personajes no jugables (NPCS)
 
