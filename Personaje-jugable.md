@@ -66,5 +66,16 @@ stateDiagram-v2
 
 ### Como agregar un estado
 Veamos esto con un ejemplo, asumiendo que agregamos el nuevo estado: "Attack". Primero debemos agregar un nodo tipo Node como hijo del nodo StateMachine:
+
+
 <img width="252" height="206" alt="imagen" src="https://github.com/user-attachments/assets/4f4ececa-aed6-46a5-bfb6-67a8531fdf18" />
 
+
+Luego agregamos el script utilizando el template para estados:
+
+
+<img width="490" height="448" alt="imagen" src="https://github.com/user-attachments/assets/f4e8752a-c926-4903-bc6f-66f15198b742" />
+
+
+Ahora se puede escribir la lógica correspondiente siguiendo el template.
+Recordar agregar las transiciones al script player_state_data.gd.
