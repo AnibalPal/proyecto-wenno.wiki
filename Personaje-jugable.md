@@ -1,3 +1,40 @@
 Estructura de nodos:
 
+Máquina de estados:
+Para el comportamiento del jugador utilizamos el patrón de [[máquina de estados finita|https://www.gdquest.com/tutorial/godot/design-patterns/finite-state-machine/]]. Específicamente el patrón de máquina de estados finita que utiliza nodos para representar los estados posibles del jugador. 
 
+Dado que el jugador pasará por constantes cambios a lo largo de su aventura, esta máquina de estados también tiene la funcionalidad de deshabilitar nodos, así podemos debugear con mayor facilidad y además facilitar el agregar / quitar habilidades sin tener que modificar tanto el código. 
+
+Para lograr esto utilizamos las siguientes clases:
+- State: Interface que muestra las funciones, parámetros y señales que puede tener cada estado. También se encarga de mostrar un cambio en el editor cuando su estado activo cambie.
+- PlayerState: Clase que hija de la interfaz State, esta solo se utiliza para revisar que el nodo dueño sea de tipo Player y contiene variables necesarias para su uso posterior.
+- StateMachine: Clase encargada de manejar las transiciones entre estados y que se ejecuten las funciones apropiadas de los nodos estados.
+- PlayerStateMachine: Clase hija de StateMachine, se encarga de la lógica de desactivación de estados y transiciones en base a la variable "active" de cada estado PlayerState.
+- PlayerStateData: Información necesaria para el correcto funcionamiento de la máquina de estados finita del jugador, contiene los nombres de los estados y las transiciones posibles entre estos.
+
+Acá se muestra un diagrama de las interacciones entre estas clases:
+
+```mermaid
+classDiagram
+    class State {
+        <>
+    }
+    class StateMachine {
+        <>
+    }
+    class PlayerStateData {
+        +virtualVar
+        +CONSTANT
+    }
+    class PlayerState {
+        +PlayerStateData data
+    }
+    class PlayerStateMachine {
+        +PlayerStateData data
+    }
+
+    State <|-- PlayerState
+    StateMachine <|-- PlayerStateMachine
+    PlayerStateData <.. PlayerState : uses
+    PlayerStateData <.. PlayerStateMachine : uses
+```
