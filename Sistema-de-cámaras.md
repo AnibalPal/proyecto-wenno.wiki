@@ -1,6 +1,6 @@
 Este juego tiene un sistema dinámico de cámaras para poder ir cambiando como sigue al jugador y los límites de las cámaras a medida que el jugador avanza por un nivel. 
 
-## Nodos:
+## Explicación del sistema
 
 ### **CameraManager**
 
@@ -15,3 +15,8 @@ Este nodo contiene los nuevos límites de la cámara y las áreas por las que de
 
 ### **CameraChangeTrigger**
 Contiene el área y un ícono para el editor. En código tiene funciones de utilidad para CameraParams.
+
+*TODO: Poner alguna imagen explicando lo anterior*
+
+## Como usar en el editor
+
