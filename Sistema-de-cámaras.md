@@ -26,9 +26,9 @@ La siguiente imagen muestra la estructura de nodos que debe seguir el sistema:
 
 <img width="1167" height="300" alt="imagen" src="https://github.com/user-attachments/assets/582531f8-1895-4537-89d4-9a6d1ed4593a" />
 
-### Parámetros
+## Parámetros
 
-## CameraManager
+### CameraManager
 
 Se deben agregar los nodos CameraParams como hijos de este, puede tener múltiples.
 
@@ -36,7 +36,7 @@ Se deben agregar los nodos CameraParams como hijos de este, puede tener múltipl
 **Player Camera:** La cámara principal del juego, normalmente sera un hijo del nodo Player.
 **Initial Params:** Una escena de tipo CameraParams para determinar los límites iniciales de la cámara.
 
-## CameraParams
+### CameraParams
 
 Se deben agregar los nodos CameraChangeTrigger como hijos de este dentro de su nodo CameraTriggers, puede tener múltiples.
 Para cambiar los límites de la cámara, utilizar los nodos TopLeft y BottomRight.
