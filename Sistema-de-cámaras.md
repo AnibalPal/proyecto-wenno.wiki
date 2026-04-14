@@ -20,7 +20,30 @@ Contiene el área y un ícono para el editor. En código tiene funciones de util
 
 ## Como usar en el editor
 
+### Estructura de nodos
+
 La siguiente imagen muestra la estructura de nodos que debe seguir el sistema:
 
 <img width="1167" height="300" alt="imagen" src="https://github.com/user-attachments/assets/582531f8-1895-4537-89d4-9a6d1ed4593a" />
+
+### Parámetros
+
+## CameraManager
+
+Se deben agregar los nodos CameraParams como hijos de este, puede tener múltiples.
+
+**Tween Duration:** Cuanto dura el cambio de cámara, aumentar este parámetro dice que tan "suave" sea el movimiento de camara cuando haya que hacer un cambio de límites de cámara.
+**Player Camera:** La cámara principal del juego, normalmente sera un hijo del nodo Player.
+**Initial Params:** Una escena de tipo CameraParams para determinar los límites iniciales de la cámara.
+
+## CameraParams
+
+Se deben agregar los nodos CameraChangeTrigger como hijos de este dentro de su nodo CameraTriggers, puede tener múltiples.
+Para cambiar los límites de la cámara, utilizar los nodos TopLeft y BottomRight.
+
+**Draw guideline:** Si dibujar el cuadrado que corresponde al tamaño del proyecto, este sirve para tener la guía visual para los límites de la cámara.
+**Guideline color:** Color de la guía.
+**Guideline width:** Ancho de las lineas de guía.
+**Line color:** Color de las lineas que muestran los nuevos límites de la cámara.
+**Line width:** Ancho de las líneas explicadas arriba.
 
