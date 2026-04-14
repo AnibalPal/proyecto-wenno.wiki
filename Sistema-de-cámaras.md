@@ -2,3 +2,5 @@ Este juego tiene un sistema dinámico de cámaras para poder ir cambiando como s
 
 ### Código:
 
+## *Camera Manager*
+
