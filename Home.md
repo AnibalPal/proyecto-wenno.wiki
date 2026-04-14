@@ -8,7 +8,7 @@ Sistemas actuales:
     - Personajes no jugables (NPCS)
 
 - Diseño de niveles:
-    - [[Sistema de camaras]]
+    - [[Sistema de cámaras]]
 
 - Interfaces de usuario:
     - TODO
