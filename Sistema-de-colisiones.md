@@ -52,7 +52,7 @@ Todas las colisiones utilizadas ya sea por el jugador o por un enemigo deben ser
 
 ## Interacciones
 
-Cuando alguna de las areas tipo Box se encuentran ocurre una interacción. El siguiente diagrama muestra las interacciones posibles por el momento:
+Cuando alguna de las areas tipo Box colisionan ocurre un evento. Llamamos a estos eventos CombatEvent, estos son delegados a la clase CombatManager que se encarga de determinar que eventos ocurren en caso de que ocurran múltiples interacciones en un frame. A continuación se muestra que colisiones causan ciertos eventos:
 
 ```mermaid
 flowchart LR
@@ -66,6 +66,10 @@ flowchart LR
     EnemyHitbox -- emite --> CLASH["CombatEvent type CLASH"]
 ```
 
+### CombatEvent
+
+Esta clase contiene la información necesaria de un evento para saber como resolverlo. Se encuentra dentro del archivo combat_manager.gd
+
 ### CombatManager
 
-TODO
+Clase global encargada de la resolución de eventos de combate en un frame. Cuando ocurre un evento, se carga en el CombatManager, luego este los resuelve al final de la función physics_process. De momento la logica de resolución es: por cada par de entidades interactuando, si hay un clash ejecuta solo ese y descarta las demás. Por ejemplo: si en un frame el jugador golpea la hitbox y hurtbox de un enemigo y a su vez el enemigo golpea la hurtbox del jugador (este caso suele ocurrir cuando el jugador y el enemigo golpean al mismo tiempo), normalmente el jugador y el enemigo deberían salir lastimados, pero como clash tiene prioridad (PlayerHitbox choca con EnemyHitbox) solo se activa el clash y el jugador y enemigo quedan intactos.
