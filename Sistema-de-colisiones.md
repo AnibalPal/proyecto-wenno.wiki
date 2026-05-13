@@ -61,7 +61,8 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    PlayerHitbox <--> EnemyHitbox -- emite --> "CombatEvent type CLASH"
+    PlayerHitbox <--> EnemyHitbox
+    EnemyHitbox -- emite --> "CombatEvent type CLASH"
 ```
 
 ### CombatManager
