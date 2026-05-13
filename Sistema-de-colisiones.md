@@ -43,9 +43,12 @@ classDiagram
 
 ### Escenas relacionadas
 
-Todas las colisiones utilizadas ya sea por el jugador o por un enemigo deben ser de la escena o PlayerHitbox o EnemyHitbox. En general cumplen la misma funcionalidad, siendo la única diferencia a que capas corresponden.
+Todas las colisiones utilizadas ya sea por el jugador o por un enemigo deben ser de la escena o PlayerHitbox / PlayerHurtbox o EnemyHitbox / EnemyHurtbox. En general cumplen la misma funcionalidad, siendo la única diferencia a que capas corresponden.
+
 - PlayerHitbox: Area2D que esta en la capa 3 (player_hitbox) y su máscara en la capa 5 (enemy_hurtbox)
-- EnemyHitbox: Area2D que esta en la capa 6 (player_hitbox) y su máscara en la capa 4 (enemy_hurtbox)
+- PlayerHurtbox: Area2D que esta en la capa 4 (player_hurtbox) y su máscara en la capa 6 (enemy_hitbox)
+- EnemyHitbox: Area2D que esta en la capa 6 (enemy_hitbox) y su máscara en la capa 4 (player_hurtbox)
+- EnemyHurtbox: Area2D que esta en la capa 5 (enemy_hurtbox) y su máscara en la capa 3 (player_hitbox)
 
 ## Interacciones
 
