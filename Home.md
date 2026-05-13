@@ -10,5 +10,8 @@ Sistemas actuales:
 - Diseño de niveles:
     - [[Sistema de cámaras]]
 
+- Colisiones:
+    - [[Sistema de colisiones]]
+
 - Interfaces de usuario:
     - TODO
