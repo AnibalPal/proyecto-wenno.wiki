@@ -1,4 +1,5 @@
 ### Estructura de nodos
+TODO
 
 ### Máquina de estados
 Para el comportamiento del jugador utilizamos el patrón de [[máquina de estados finita|https://www.gdquest.com/tutorial/godot/design-patterns/finite-state-machine/]]. Específicamente el patrón de máquina de estados finita que utiliza nodos para representar los estados posibles del jugador. 
