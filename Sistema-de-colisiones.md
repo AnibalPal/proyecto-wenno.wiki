@@ -56,7 +56,12 @@ Cuando alguna de las areas tipo Box se encuentran ocurre una interacción. El si
 
 ```mermaid
 flowchart LR
-    PlayerHitbox <--> EnemyHitbox <--> Caca
+    PlayerHitbox/EnemyHitbox <--> PlayerHurtbox/EnemyHurtbox -- emite --> CombatEvent type DAMAGE
+```
+
+```mermaid
+flowchart LR
+    PlayerHitbox <--> EnemyHitbox -- emite --> CombatEvent type CLASH
 ```
 
 ### CombatManager
