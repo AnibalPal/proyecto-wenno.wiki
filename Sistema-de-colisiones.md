@@ -57,7 +57,7 @@ Cuando alguna de las areas tipo Box se encuentran ocurre una interacción. El si
 ```mermaid
 flowchart LR
     PlayerHitbox/EnemyHitbox <--> PlayerHurtbox/EnemyHurtbox
-    PlayerHurtbox/EnemyHurtbox -- emite --> DAMAGE["CombatEvent type CLASH"]
+    PlayerHurtbox/EnemyHurtbox -- emite --> DAMAGE["CombatEvent type DAMAGE"]
 ```
 
 ```mermaid
