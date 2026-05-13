@@ -19,6 +19,10 @@ classDiagram
         +var collision_color
         +var damage
     }
+    class PlayerHurtbox {
+        +editor_func _process()
+        +var collision_color
+    }
     class EnemyHitbox {
         +func get_damage()
         +editor_func _ready()
@@ -26,9 +30,15 @@ classDiagram
         +var collision_color
         +var damage
     }
+    class EnemyHurtbox {
+        +editor_func _process()
+        +var collision_color
+    }
     Area2D <|-- Box
     Box <|-- PlayerHitbox
+    Box <|-- PlayerHurtbox
     Box <|-- EnemyHitbox
+    Box <|-- EnemyHurtbox
 ```
 
 ### Escenas relacionadas
