@@ -47,7 +47,7 @@ Todas las colisiones utilizadas ya sea por el jugador o por un enemigo deben ser
 
 - PlayerHitbox: Area2D que esta en la capa 3 (player_hitbox) y su máscara en la capa 5 (enemy_hurtbox) y 6 (enemy_hitbox)
 - PlayerHurtbox: Area2D que esta en la capa 4 (player_hurtbox) y su máscara en la capa 6 (enemy_hitbox)
-- EnemyHitbox: Area2D que esta en la capa 6 (enemy_hitbox) y su máscara en la capa 4 (player_hurtbox)
+- EnemyHitbox: Area2D que esta en la capa 6 (enemy_hitbox) y su máscara en la capa 3 (player_hitbox) y 4 (player_hurtbox)
 - EnemyHurtbox: Area2D que esta en la capa 5 (enemy_hurtbox) y su máscara en la capa 3 (player_hitbox)
 
 ## Interacciones
