@@ -1,6 +1,6 @@
-### Hitboxes y hurtboxes
+## Hitboxes y hurtboxes
 
-## Clases
+### Clases
 Las hitboxes mantienen el siguiente esquema de clases:
 
 ```mermaid
@@ -31,12 +31,12 @@ classDiagram
     Box <|-- EnemyHitbox
 ```
 
-## Escenas relacionadas
+### Escenas relacionadas
 
 TODO
 
-### Interacciones
+## Interacciones
 
-## CombatManager
+### CombatManager
 
 TODO
