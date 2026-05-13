@@ -58,7 +58,8 @@ Cuando alguna de las areas tipo Box se encuentran ocurre una interacción. El si
 flowchart LR
     newLines["`Line1
     Line 2
-    Line 3`"] <--> caca 
+    Line 3`"] 
+    <--> caca 
 ```
 
 ### CombatManager
