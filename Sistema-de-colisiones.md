@@ -66,6 +66,8 @@ flowchart LR
     EnemyHitbox -- emite --> CLASH["CombatEvent type CLASH"]
 ```
 
+NOTA: las interacciones siempre son emitidas por el jugador
+
 ### CombatEvent
 
 Esta clase contiene la información necesaria de un evento para saber como resolverlo. Se encuentra dentro del archivo combat_manager.gd
