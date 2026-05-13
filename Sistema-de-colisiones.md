@@ -56,12 +56,9 @@ Cuando alguna de las areas tipo Box se encuentran ocurre una interacción. El si
 
 ```mermaid
 flowchart LR
-    newlines[
-        "`
-        PlayerHitbox 
-        EnemyHitbox
-        `"
-    ] <--> caca 
+    newLines["`Line1
+    Line 2
+    Line 3`"] <--> caca 
 ```
 
 ### CombatManager
