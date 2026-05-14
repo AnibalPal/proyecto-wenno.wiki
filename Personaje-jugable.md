@@ -23,6 +23,7 @@ classDiagram
     }
     namespace Player {
         class PlayerState
+        class PlayerAttackState 
         class PlayerStateMachine
         class PlayerStateData
     }
