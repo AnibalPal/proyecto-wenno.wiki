@@ -41,11 +41,16 @@ classDiagram
     class PlayerState {
         <>
     }
+    class PlayerAttackState {
+        +func on_animation_finished
+        +func on_animation_frame_changed
+    }
     class PlayerStateMachine {
         <>
     }
 
     State <|-- PlayerState
+    PlayerAttackState <|-- PlayerState
     StateMachine <|-- PlayerStateMachine
     PlayerStateData <.. PlayerState : uses
     PlayerStateData <.. PlayerStateMachine : uses
