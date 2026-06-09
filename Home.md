@@ -2,6 +2,9 @@ Esta wiki describe los sistemas principales y como trabajar sobre estos. Tambié
 
 Sistemas actuales:
 
+- Progresion:
+    - [[Sistema de progresion]]
+
 - Personajes:
     - Base
     - [[Personaje jugable|Personaje jugable]]
