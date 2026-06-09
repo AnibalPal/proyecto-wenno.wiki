@@ -1,5 +1,15 @@
 ## PlayerData
-Esta clase contiene un diccionario con toda la información necesaria para que el jugador avance por el videojuego. 
+Esta clase contiene un diccionario con toda la información necesaria para que el jugador avance por el videojuego. Tambien se encarga del guardado y cargado de la partida.
+
+Dado que las señales de esta clase se pueden utilizar en cualquier lado anotare acá donde y como se estan utilizando actualmente:
+- `s_update_player_status`:
+    - Conectada en la misma `PlayerData` para actualizar el diccionario correspondiente.
+    - Emitida en `StageManager` cuando cambia una cámara para registrar la posición actual del jugador.
+- `s_update_map_progression`:
+    - Conectada en la misma `PlayerData` para actualizar el diccionario correspondiente.
+    - Conectada en `MapManager` para actualizar la interfaz de usuario del jugador.
+    - Emitida en `StageManager` cuando cambia una cámara para registrar la posición actual del jugador y actualizar el mapa correspondiente.
+
 
 ## Progresión del jugador
 En este objeto se muestran cosas como el dinero del jugador, su salud máxima, mejoras, etc. 
@@ -24,3 +34,5 @@ El objeto muestra que niveles han sido desbloqueados y que lugares ha visitado e
                 }}
 }
 ```
+
+Para actualizar este diccionario se utiliza la señal `s_update_map_progression`. Esta señal esta conectada en 2 partes, una para actualizar el JSON, y una segunda para actualizar la interfaz de usuario.
