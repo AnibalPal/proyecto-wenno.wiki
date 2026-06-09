@@ -10,6 +10,7 @@ Sistemas actuales:
 
 - Diseño de niveles:
     - [[Sistema de cámaras]]
+    - [[Sistema de mapas]]
 
 - Colisiones:
     - [[Sistema de colisiones]]
