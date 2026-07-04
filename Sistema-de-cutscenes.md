@@ -4,7 +4,7 @@ Las cutscenes en el juego serán de dos tipos: dentro del juego utilizando el mo
 Para entrar a una cutscene, el jugador debe tocar un trigger de cutscene y así empieza la cutscene.
 Cuando empieza una cutscene:
 - Desaparece la UI del usuario
-- El jugador solo puede presionar un bóton para avanzar los cuadros de dialogo o pausar la cutscene, donde podrá saltarla si lo desea.
+- El jugador solo puede presionar un botón para avanzar los cuadros de dialogo o pausar la cutscene, donde podrá saltarla si lo desea.
 - Al terminar la cutscene se pueden mantener algunos enemigos o npcs en el juego, por ejemplo en una cutscene se podrían invocar enemigos, estos permanecerán en el juego cuando el jugador vuelva a tener el control.
 
 Diagrama de clases:
@@ -17,6 +17,7 @@ Tiene como estructura dos nodos principales, Entities (Node2D) y Trigger (Area2D
 
 ## Entidades que pueden interactuar en cutscenes
 Estas son las que están dentro del nodo Entities. Estas tienen que cumplir los siguiente:
+- Su nodo base debe ser de tipo CharacterEntity dado que interactúan con el sistema de colisiones de godot y utilizan las funciones base de CharacterEntity para rotar / mover el nodo raiz.
 - Tener una función para entrar al modo cutscene que se llamará ```enter_cutscene_mode() -> void```
 - Tener una máquina de estados finita de tipo CutsceneStateMachine (o que extienda a CutsceneStateMachine)
 
@@ -27,3 +28,13 @@ De momento solo utilizan BaseCutsceneStateMachine.
 Normalmente tienen 2 máquinas de estados finitas asociadas si es que es necesario que aparezcan en cutscenes.
 
 ## CutsceneStateMachine
+Extiende a StateMachine, se encarga de lo siguiente: 
+- Agrega un par de variables necesarias para el funcionamiento de las cutscenes, además de las señales necesarias.
+    - Tiene una variable export para agregarle una burbuja de dialogo asociada a la entidad de cutscene.
+    - Tiene las siguientes señales:
+        - s_end_cutscene -> se utiliza cuando se termina la cutscene, generalmente CutsceneManager llama una función para emitir esta señal.
+        - s_persist(entity: Node) -> se utiliza cuando queremos que una entidad se mantenga en pantalla cuando termina la cutscene.
+        - s_action_complete -> se utiliza cuando termina una acción (CutsceneAction) cuando se esta en modo cutscene.
+ 
+- Tiene funciones virtuales que deben ser sobreescritas por la clase que la extienda. 
+- Tiene la función para instanciar una burbuja de dialogo.
