@@ -16,7 +16,7 @@ flowchart LR
         CutsceneManager
         CutsceneManager -->|controla| Cutscene
         CutsceneManager -->|controla| Player   
-        Cutscene -->|tiene| CutsceneEntities["Cutscene entities"]
+        Cutscene -->|tiene| CutsceneEntities@{ shape: procs, label: "Cutscene entities"}
         Cutscene -->|tiene| CutsceneTrigger["Cutscene trigger"] 
         CutsceneEntities -->|cada entidad debe tener| CutsceneStateMachine
         Player -->|tiene| CutsceneStateMachine
