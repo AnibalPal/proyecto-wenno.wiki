@@ -7,7 +7,28 @@ Cuando empieza una cutscene:
 - El jugador solo puede presionar un botón para avanzar los cuadros de dialogo o pausar la cutscene, donde podrá saltarla si lo desea.
 - Al terminar la cutscene se pueden mantener algunos enemigos o npcs en el juego, por ejemplo en una cutscene se podrían invocar enemigos, estos permanecerán en el juego cuando el jugador vuelva a tener el control.
 
-Diagrama de clases:
+Diagrama de flujo:
+
+```mermaid
+flowchart LR
+    subgraph Interacción de nodos en modo cutscene
+        direction TB
+        CutsceneManager
+        CutsceneManager -->|controla| Cutscene
+        CutsceneManager -->|controla| Player   
+        Cutscene -->|tiene| CutsceneEntities["Cutscene entities"]
+        Cutscene -->|tiene| CutsceneTrigger["Cutscene trigger"] 
+        CutsceneEntities -->|cada entidad debe tener| CutsceneStateMachine
+        Player -->|tiene| CutsceneStateMachine
+    end
+    
+    subgraph Activación de una cutscene
+        direction TB
+        CutsceneAct[Cutscene] -->|tiene| CutsceneTriggerAct[CutsceneTrigger]
+        PlayerAct[Player] -->|activa| CutsceneTriggerAct[CutsceneTrigger]
+        CutsceneTriggerAct[CutsceneTrigger] -->|invoca| CutsceneManagerAct[CutsceneManager]
+    end
+```
 
 ## Nodo CutsceneManager
 Se encarga de mover al jugador y mover la cutscene actual. Cuando el jugador inicia una cutscene, cutscene manager recibe la señal, causando que el jugador entre en modo cutscene y obteniendo una referencia al nodo cutscene actual. Ahora cutscene manager lee la lista de acciones que deben ocurrir y las va ejecutando por pasos. Un paso (CutsceneStep) esta compuesto de varias acciones (CutsceneAction), entonces el CutsceneManager recibe una acción y lee la lista de pasos correspondientes, si es de un jugador, entrega esa información al jugador, de no ser así, le entrega los pasos correspondientes al nodo Cutscene, que ejecutará el paso dependiendo del nombre de la entidad y el tipo de acción. Cada vez que termine una acción, se avisa con una señal que recibe la cutscene, una vez recibida todas las señales esperadas del paso actual, cutscene da una señal para avisar que termino su paso, lo mismo pasa con el jugador, entonces una vez que CutsceneManager recibe las dos señales de exito (del jugador y el nodo cutscene) se avanza al siguiente paso. Una vez terminados todos los pasos, CutsceneManager devuelve el control al jugador y cutscene ejecuta su función de termino, en esta función se suele limpiar la cutscene para que el jugador no pueda acceder denuevo con el mismo trigger, y además puede hacer otras funciones como hacer que alguna entidad de la cutscene se mantenga en juego o si hubo algun cambio en los atributos del jugador también los ejecuta.
