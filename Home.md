@@ -20,3 +20,6 @@ Sistemas actuales:
 
 - Interfaces de usuario:
     - TODO
+
+- Cutscenes
+    - [[Sistema de cutscenes]]
