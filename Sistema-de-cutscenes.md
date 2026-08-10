@@ -59,3 +59,6 @@ Extiende a StateMachine, se encarga de lo siguiente:
  
 - Tiene funciones virtuales que deben ser sobreescritas por la clase que la extienda. 
 - Tiene la función para instanciar una burbuja de dialogo.
+
+## Nodo DialogueBubble
+Se utiliza para mostrar texto en alguna parte de la cutscene, aca se leen los inputs del usuario para manejar el estado de la burbuja, por ejemplo si hay texto apareciendo, apretar el boton para la siguiente parte de la cutscene hace que el texto aparezca de inmediato, si el texto esta completo, apretarlo denuevo hace que continue la cutscene.
