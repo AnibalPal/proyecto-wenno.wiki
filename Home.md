@@ -21,5 +21,8 @@ Sistemas actuales:
 - Interfaces de usuario:
     - TODO
 
-- Cutscenes
+- Comics
+    - [[Sistema de comic]]
+
+- Cutscenes (en el juego)
     - [[Sistema de cutscenes]]
