@@ -15,7 +15,7 @@ Cada efecto tiene ciertos tipos de efecto que se pueden utilizar, por ejemplo un
 
 Entonces si queremos que el comic empiece con una transicion de fade out, un cambio a un fondo y que aparezca texto en pantalla, debemos llenar el comic step de la siguiente manera:
 
-<img width="399" height="703" alt="image" src="https://github.com/user-attachments/assets/e5d767de-2b52-480b-af67-bcee1150cf08" />
+<img width="580" height="807" alt="image" src="https://github.com/user-attachments/assets/3ba6ca66-ca75-4319-ab3a-88be36ceab86" />
 
 Hay algunas transiciones que no se pueden usar en conjunto, eso lo dejo para después dado que aun esta en construcción esta feature dependiendo de las necesidades del usuario.
 
